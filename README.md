@@ -1,16 +1,24 @@
 # Gabriel Tengey — Data Analytics Portfolio
 
-I am learning data analysis in public. I do not have a related degree or prior experience in this field.
+I'm currently learning Data Analytics and building practical projects to develop my skills.
 
-My plan is 90 days, 2 hours a day, 6 days a week. I started on 23 December 2026. My goal is to become ready for an entry-level remote role as a Junior Data Analyst or Marketing/E-Commerce Data Analyst.
+My plan is 90 days. My goal is to become a Junior Data Analyst or Marketing/E-commerce Data Analyst. I am based in Ghana (GMT) and open to remote opportunities.
 
 I only add a project here when it is fully finished. That means the analysis, the takeaways and the README are all done.
 
-## Tools I have learned so far
+## Tools and skills
+
+Tools I have learned and practised so far:
 
 - Excel: cleaning messy data, formulas, lookups, pivot tables, charts and simple dashboards
 
-I have not learned SQL, Power BI or GA4 yet. They are next in my plan. I will add them here when I have finished real projects with them.
+Tools I have not learned yet:
+
+- SQL
+- Power BI
+- GA4
+
+I will add these tools here when I have finished real projects with them.
 
 ## Completed projects
 
@@ -21,12 +29,8 @@ I have not learned SQL, Power BI or GA4 yet. They are next in my plan. I will ad
 ## My progress so far
 
 - Week 1: Excel cleaning and core formulas. One project is finished and listed above.
-- Week 2: lookups, pivot tables, cohort analysis and a dashboard. The analysis is done, but the documentation is not finished yet, so it is not listed here.
+- Week 2: lookups, pivot tables, cohort analysis and a dashboard. The analysis is done, but the documentation is not finished yet, so it is not listed as a completed project.
 
 ## What I am learning now
 
 I am doing a practice project to repeat my Week 1 and Week 2 lessons and finish the documentation properly. After that, I start SQL.
-
-## Where I am
-
-Ghana (GMT). I am open to remote roles.
