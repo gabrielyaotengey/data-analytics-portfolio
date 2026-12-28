@@ -2,7 +2,7 @@
 
 I'm currently learning Data Analytics and building practical projects to develop my skills.
 
-My plan is 90 days. My goal is to become a Junior Data Analyst or Marketing/E-commerce Data Analyst. I am based in Ghana (GMT) and open to remote opportunities.
+My goal is to become a Junior Data Analyst. I am based in Ghana (GMT) and open to remote opportunities.
 
 I only add a project here when it is fully finished. That means the analysis, the takeaways and the README are all done.
 
