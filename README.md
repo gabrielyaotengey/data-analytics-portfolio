@@ -25,12 +25,17 @@ I will add these tools here when I have finished real projects with them.
 ### Week 1 — Excel
 
 - [Marketing analysis](Week-01-Excel/marketing-analysis/README.md) — I cleaned messy marketing campaign data and checked which channels were making good use of the money spent on them.
+- [E-commerce analysis](Week-01-Excel/ecommerce-analysis/README.md) — I cleaned messy e-commerce orders and found that Fashion had the worst return and cancellation rate at 57.9%.
+
+### Week 2 — Excel
+
+- [Customer analysis](Week-02-Excel/customer-analysis/README.md) — I joined orders, products and customers with INDEX/MATCH, built pivot tables and a cohort table, and found that 68.3% of December revenue came from customers who first bought in October.
 
 ## My progress so far
 
-- Week 1: Excel cleaning and core formulas. One project is finished and listed above.
-- Week 2: lookups, pivot tables, cohort analysis and a dashboard. The analysis is done, but the documentation is not finished yet, so it is not listed as a completed project.
+- Week 1: Excel cleaning and core formulas. Two projects finished and listed above.
+- Week 2: lookups, pivot tables, cohort analysis and a dashboard. One project finished and listed above.
 
 ## What I am learning now
 
-I am doing a practice project to repeat my Week 1 and Week 2 lessons and finish the documentation properly. After that, I start SQL.
+I am doing a practice project to repeat my Week 1 and Week 2 lessons. After that, I start SQL.
