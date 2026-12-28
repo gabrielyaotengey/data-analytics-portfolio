@@ -30,6 +30,7 @@ I will add these tools here when I have finished real projects with them.
 ### Week 2 — Excel
 
 - [Customer analysis](Week-02-Excel/customer-analysis/README.md) — I joined orders, products and customers with INDEX/MATCH, built pivot tables and a cohort table, and found that 68.3% of December revenue came from customers who first bought in October.
+- [E-commerce orders cohort practice](Week-02-Excel/ecommerce-orders-cohort-practice/README.md) — A practice project repeating my Week 1 and Week 2 lessons: cleaning, lookups, pivot tables and cohort retention. VIP customers brought the most revenue at $3,049.65.
 
 ## My progress so far
 
